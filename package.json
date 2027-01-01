@@ -1,6 +1,6 @@
 {
   "name": "trustux",
-  "version": "0.8.4",
+  "version": "0.8.5",
   "description": "Trustux — verificación de firma digital 100% local (PAdES + XAdES), con UI web y SSO opcional via Lockatus. Parte de la Suite Escriba.",
   "type": "module",
   "license": "Apache-2.0",
@@ -12,7 +12,7 @@
   "dependencies": {
     "@jspawn/qpdf-wasm": "^0.0.2",
     "@peculiar/webcrypto": "^1.7.1",
-    "@xmldom/xmldom": "^0.8.13",
+    "@xmldom/xmldom": "^0.8.15",
     "asn1js": "^3.0.10",
     "cfb": "^1.2.2",
     "jose": "^5.10.0",
